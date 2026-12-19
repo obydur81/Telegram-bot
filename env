@@ -1,0 +1,6 @@
+BOT_TOKEN=123456789:ABCdefGHIjklMNOpqrsTUVwxyz
+ADMIN_ID=123456789
+WEBAPP_URL=https://your-miniapp-url.web.app
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_KEY=your-supabase-service-or-anon-key
+PORT=3000
